@@ -1,4 +1,4 @@
-Combat Encounters in Draw Steel make some significant departures from the core foundry experience, due to the system's unique initiative system. 
+Combat Encounters in Draw Steel make some significant departures from the core foundry experience, due to the system's unique initiative system.
 
 The Foundry [Knowledge Base](https://foundryvtt.com/article/combat/) has more info on the basics of combat encounters; this page is focused on system-specific information.
 
