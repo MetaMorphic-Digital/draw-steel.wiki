@@ -23,7 +23,8 @@ This embed displays similarly as the statblocks in the book and contains the sam
   - "villain-action"
 - For Features, there isn't sufficient information in the data model to assign the icon using logic alone. Thus, Features default to using the "trait" (star) icon. If you wish to select the icon yourself, you must use the flag described above to override the icon.
 - In statblocks, some Features come at the beginning of the list, before Abilities, and others come at the end. Thus there is another flag option for Features, under the same namespace: `draw-steel.embedDisplay`, under the `displayAtEnd` property. This is a `Boolean` that exists on the Feature. Set it to `true` to put that Feature after the Abilities, rather than before. The order is otherwise retained.
-- You can set this flag on an item in Foundry via `item.setFlag("draw-steel", "embedDisplay", { iconOverride: "special", displayAtEnd: true  }`
+- You can set this flag on an item in Foundry via `item.setFlag("draw-steel", "embedDisplay", { iconOverride: "special", displayAtEnd: true  })`
+- Abilities with the "Ancestry Malice" category will not be shown unless you use `showAll=true` in the embed configuration (i.e. @Embed&ZeroWidthSpace;[uuid showAll=true])
 
 ## Item Embeds
 
@@ -148,7 +149,7 @@ The `[[/apply]]` enricher allows you to link status effects, either from an item
 - [&ZeroWidthSpace;[/apply Rage stacking=true]]: Apply "Rage" and allow stacking multiple copies of the effect.
 - [&ZeroWidthSpace;[/apply Fated originDuration=true end=turn]]: Apply "Fated" and set it to end at the next turn of the source actor (rather than the end of the target's next turn).
 - [&ZeroWidthSpace;[/apply xww2tw1knkZ9x4A3]]: Apply the effect with an ID of `xww2tw1knkZ9x4A3`. You can grab an effect's ID by right clicking the passport icon in the top right of the active effect config.
-- [&ZeroWidthSpace;[/apply Item.uU7qrouU5PlbLWIM.ActiveEffect.xww2tw1knkZ9x4A3]]: Apply an effect by UUID, which can be grabbed by left clicking the passport icon in the top right of the active effect config.. Unlike the ID and name matching, this allows referencing a custom active effect without being inside the parent's html fields.
+- [&ZeroWidthSpace;[/apply Item.uU7qrouU5PlbLWIM.ActiveEffect.xww2tw1knkZ9x4A3]]: Apply an effect by UUID, which can be grabbed by left clicking the passport icon in the top right of the active effect config. Unlike the ID and name matching, this allows referencing a custom active effect without being inside the parent's html fields.
 
 ## Potency
 
