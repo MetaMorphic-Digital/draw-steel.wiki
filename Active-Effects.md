@@ -4,7 +4,7 @@ The Foundry [Knowledge Base](https://foundryvtt.com/article/active-effects/) has
 
 ## Legend
 
-`[number]` - These square brackets mean "replace this with your value of the type within the brackets". So this example: `[number]` would mean you input `3`. If roll data is allowed, you can input any roll data that would _evaluate_ to a number (no dice allowed).
+`[number]` - These square brackets mean "replace this with your value of the type within the brackets". So this example: `[number]` would mean you input `3`. If roll data is allowed, you can input any roll data that would *evaluate* to a number (no dice allowed).
 
 `[formula]` - When `formula` is mentioned in this document it means this value can be populated with any dice formula. For example, an ability could add an effect with the Effect Value of `1d6`. These fields always allow for the use of roll data.
 
@@ -97,9 +97,9 @@ If it is one of the automated conditions that require a targeted token as the so
 Draw Steel has three different predefined effect durations `End of Turn (EoT)`, `Save Ends`, and `End of Encounter`.
 Additionally, the Save Ends duration allows for defining the saving throw formula. The default is `1d10 + @combat.save.bonus`.
 
-+ `EoT` will automatically self-disable when a combatant ends their turn with the `End turn` button in the initiative tracker or a new combatant's turn begins.
-+ `Save Ends` will prompt the combatant's owners to configure the save threshold and add any situational bonuses. The roll message has a button to spend a hero token to automatically succeed. If multiple players own an actor, the active GM will receive a dialog to help delegate rolls.
-+ `End of Encounter` effects will automatically self-disable alongside the encounter.
+*   `EoT` will automatically self-disable when a combatant ends their turn with the `End turn` button in the initiative tracker or a new combatant's turn begins.
+*   `Save Ends` will prompt the combatant's owners to configure the save threshold and add any situational bonuses. The roll message has a button to spend a hero token to automatically succeed. If multiple players own an actor, the active GM will receive a dialog to help delegate rolls.
+*   `End of Encounter` effects will automatically self-disable alongside the encounter.
 
 The system also supports timed durations. Effects that have outlasted their duration are automatically suppressed; keep in mind that turn-based durations are unreliable due to Draw Steel's dynamic initiative count.
 
@@ -120,7 +120,7 @@ The last tab includes the meat of the active effect system, where the actual cha
 
 While there are similarities with roll data, active effects generally lead with `system.` instead of `@`. To add a temporary bonus to stability via an active effect, the active effect will need to look as the following example:
 
-|system.combat.stability|Add|[value]|
+|system.combat.stability|Add|\[value]|
 |---|---|---|
 
 #### Characteristic Keys
@@ -179,8 +179,8 @@ For modifying the roll formula of ability rolls, see Ability Modifiers below.
 |Speed|`system.movement.value`|
 |Movement Multiplier|`system.movement.multiplier`|
 |Disengage|`system.movement.disengage`|
-|Damage [Type] Immunity|`system.damage.immunities.[type]`|
-|Damage [Type] Weakness|`system.damage.weaknesses.[type]`|
+|Damage \[Type] Immunity|`system.damage.immunities.[type]`|
+|Damage \[Type] Weakness|`system.damage.weaknesses.[type]`|
 |Condition Immunity|`system.statuses.immunities`|
 |Flankable|`system.statuses.flankable`|
 |Slowed Speed|`system.statuses.slowed.speed`|
@@ -209,7 +209,7 @@ For modifying the roll formula of ability rolls, see Ability Modifiers below.
 > |`system.damage.immunities.fire`|Add|`3`|
 > |---|---|---|
 >
-></details>
+> </details>
 
 > <details><summary>The viable conditions for Immunities are:</summary>
 >
@@ -232,7 +232,7 @@ For modifying the roll formula of ability rolls, see Ability Modifiers below.
 > |`system.statuses.immunities`|Add|`slowed`|
 > |---|---|---|
 >
-></details>
+> </details>
 
 #### Token Properties
 
@@ -284,8 +284,9 @@ Ability modifiers support a far more limited set of keys, but still use the same
 |`power.roll.dice.mode`|When the number of dice is more than 2, set to `kh` or `kl` to detemine if Keep Highest 2 or Keep Lowest 2 should be used. `kh` is the default.|
 
 **Notes:**
-- For `ignoredImmunities`, use the "Add" change type with values like `fire`, `cold`, `lightning`, or `all` to ignore all damage immunities.
-- For `forced...`:
-  - Type-specific bonuses (push/pull/slide) apply only to their matching movement types
-  - Forced movement bonuses apply across all tiers; there is no way to target bonuses per tier
-- For `keyword`, use the "Add" change type with values like `magic` or `strike`
+
+*   For `ignoredImmunities`, use the "Add" change type with values like `fire`, `cold`, `lightning`, or `all` to ignore all damage immunities.
+*   For `forced...`:
+    *   Type-specific bonuses (push/pull/slide) apply only to their matching movement types
+    *   Forced movement bonuses apply across all tiers; there is no way to target bonuses per tier
+*   For `keyword`, use the "Add" change type with values like `magic` or `strike`

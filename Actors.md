@@ -7,11 +7,13 @@ The Foundry [Knowledge Base](https://foundryvtt.com/article/actors/) has more in
 The actor sheets in Draw Steel feature both a "Play" and "Edit" mode, which can be toggled using the buttons in the top right of the sheet.
 
 In play mode:
-- You can click the Characteristic labels to prompt for a roll, including the opportunity to select a relevant skill or apply edges and boons.
+
+*   You can click the Characteristic labels to prompt for a roll, including the opportunity to select a relevant skill or apply edges and boons.
 
 In edit mode:
-- You can adjust the base values.
-- The adjustments from ActiveEffects and advancements are *not* displayed.
+
+*   You can adjust the base values.
+*   The adjustments from ActiveEffects and advancements are *not* displayed.
 
 ### Tokens
 
@@ -19,7 +21,7 @@ Actors are represented on the canvas via tokens. Draw Steel includes a number of
 
 **Attribute Bars:** The Token attribute bars will assume a "delta" change if you enter a number prefixed with a `+` or `-`, so `-5` means "reduce attribute by 5" rather than "set attribute to `-5`". If you want to *set* an attribute to a negative value, prefix with `=-`, e.g. `=-5` to set to `-5`.
 
-**Flanking:** The system automates the edge on melee strikes from Flanking; it requires line of effect and the ability to take triggered actions. It is possible to mark an actor as unflankable. See the `Flankable` condition in [[Active Effects]] for more information.
+**Flanking:** The system automates the edge on melee strikes from Flanking; it requires line of effect and the ability to take triggered actions. It is possible to mark an actor as unflankable. See the `Flankable` condition in \[\[Active Effects]] for more information.
 
 **Token Ruler:** Dragging a token in Draw Steel will both display distance information based on the token's movement value and selected movement type as well as the *quantity* of free strikes triggered.
 
@@ -38,11 +40,12 @@ If a player character has a defined class with a defined Heroic Resource generat
 ### Hero Tokens
 
 All heroes share a "Hero Token" pool from which they can dig deeper. Players can spend hero tokens in a number of ways. The current number of hero tokens is displayed in the bottom left below the player list.
-- Clicking the "Stamina" button on the character sheet will spend two hero tokens to regain stamina equal to the hero's recovery value.
-- Clicking the "Surges" button will spend a hero token to gain two surges.
-- Saving throws include a button to spend a hero token to turn a failure into a success.
-- Tests include a button to spend a hero token to reroll the test.
-- You can always use the vertical ellipsis menu below the Players list to spend hero tokens without any automated effect.
+
+*   Clicking the "Stamina" button on the character sheet will spend two hero tokens to regain stamina equal to the hero's recovery value.
+*   Clicking the "Surges" button will spend a hero token to gain two surges.
+*   Saving throws include a button to spend a hero token to turn a failure into a success.
+*   Tests include a button to spend a hero token to reroll the test.
+*   You can always use the vertical ellipsis menu below the Players list to spend hero tokens without any automated effect.
 
 Directors have additional options in the vertical ellipsis menu, including giving hero tokens and resetting the total to the number of heroes in the game.
 

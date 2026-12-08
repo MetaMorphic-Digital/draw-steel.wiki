@@ -1,4 +1,4 @@
-The Foundry [Knowledge Base](<https://foundryvtt.com/article/journal/>) has more info on the basics of journals; this page is focused on system-specific information.
+The Foundry [Knowledge Base](https://foundryvtt.com/article/journal/) has more info on the basics of journals; this page is focused on system-specific information.
 
 ## New Page Subtypes
 

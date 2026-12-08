@@ -32,4 +32,4 @@ Language Advancements allow specifying a language to be granted. If not all lang
 
 ## Actor Choice
 
-The Summoning and Companion advancement types are a form of Actor Choice advancement and are used in the [[Summoning]] system.
+The Summoning and Companion advancement types are a form of Actor Choice advancement and are used in the \[\[Summoning]] system.

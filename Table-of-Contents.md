@@ -32,10 +32,10 @@ The data for configuring pages is stored in `flags.draw-steel.table-of-contents`
 
 The type flag indicates how the journal entry will be sorted and displayed on the ToC. There are four types supported by the system:
 
-- `chapter`: Chapters are sorted first and the entry name is displayed as a large heading. They will automatically list all of their pages below.
-- `appendix`: Appendices are sorted last and also displayed as a large header. By default they do not display their individual pages, but that can be overridden using the `showPages` flag (see below).
-- `special`: Special is used for journal entries that should appear as if they are pages beneath a chapter or appendix. They also hide their pages by default.
-- `header`: The first page of this journal entry will be displayed inline at the top of the table of contents.
+*   `chapter`: Chapters are sorted first and the entry name is displayed as a large heading. They will automatically list all of their pages below.
+*   `appendix`: Appendices are sorted last and also displayed as a large header. By default they do not display their individual pages, but that can be overridden using the `showPages` flag (see below).
+*   `special`: Special is used for journal entries that should appear as if they are pages beneath a chapter or appendix. They also hide their pages by default.
+*   `header`: The first page of this journal entry will be displayed inline at the top of the table of contents.
 
 The configuration app also includes "Hidden", which is stored as `""`. These will not display in the ToC and are useful for pages you want to use for embeds and references rather than direct viewing by users.
 
@@ -74,8 +74,8 @@ The `title` flag provides an override to the page's name for display in the ToC.
 
 The `show` flag controls whether the individual page is shown. The order of priority is as follows.
 
-1. If the journal does not show pages (see above), then no pages will be shown.
-2. The explicit value of the `show` flag if set.
-3. If the page's `title.level` value is equal to `1` it will show by default.
+1.  If the journal does not show pages (see above), then no pages will be shown.
+2.  The explicit value of the `show` flag if set.
+3.  If the page's `title.level` value is equal to `1` it will show by default.
 
 So `show: false` will hide a level 1 title, and `show: true` will display a level 2 or 3 title.

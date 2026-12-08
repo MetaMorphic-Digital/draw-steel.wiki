@@ -20,4 +20,4 @@ A strained condition will display when the user is below 0 clarity.
 
 ## Summon
 
-See [[Summoning]] for a full explanation.
+See \[\[Summoning]] for a full explanation.

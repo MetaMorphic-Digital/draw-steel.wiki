@@ -8,7 +8,7 @@ Abilities can have a "Summon" special effect where you specify the UUIDs to summ
 
 ## Companion Summoning
 
-The Beastheart class uses Companion summoning, which uses the Companion Choice advancement to pick the companion and which can be summoned via the summon enricher [&ZeroWidthSpace;[/summon type=companion]]. All of the Beastheart's companion abilities are copied over to the companion as part of this process; other functionality is handled as part of the Companion's own advancements.
+The Beastheart class uses Companion summoning, which uses the Companion Choice advancement to pick the companion and which can be summoned via the summon enricher \[​\[/summon type=companion]]. All of the Beastheart's companion abilities are copied over to the companion as part of this process; other functionality is handled as part of the Companion's own advancements.
 
 ## Portfolio Summoning
 
@@ -21,10 +21,11 @@ Furthermore, the summoned actors will be added to the currently active combat an
 For non-ability items that need to summon, the `[[/summon]]` enricher is the best method.
 
 It is not possible to summon actors sourced from compendiums in a context with no summoner, e.g., in a generic Chat Message.
-- [&ZeroWidthSpace;[/summon Compendium.draw-steel.monsters.Actor.5oS4rixqbIcsziNm]]: Summon an Abyssal Hyena. World actors are also supported.
-- [&ZeroWidthSpace;[/summon actor=Compendium.draw-steel.monsters.Actor.5oS4rixqbIcsziNm]]: You can specify the actor to summon.
-- [&ZeroWidthSpace;[/summon Compendium.draw-steel.monsters.Actor.5oS4rixqbIcsziNm count=3]]: You can summon more than one actor at a time by specifying the count.
-- [&ZeroWidthSpace;[/summon type=companion]]: Perform a companion summon.
-- [&ZeroWidthSpace;[/summon portfolio=call-forth]]: Perform a portfolio summon using the portfolio for the identified ability.
-- [&ZeroWidthSpace;[/summon portfolio=call-forth signatureOnly=true]]: Perform a portfolio summon but restrict to signature minions in the portfolio.
-- [&ZeroWidthSpace;[/summon Actor.5oS4rixqbIcsziNm summoner=Actor.k0hqADu4kFGzDQ9z]]: Specify an actor as the summoner by providing their UUID. Summoner should be a world actor.
+
+*   \[​\[/summon Compendium.draw-steel.monsters.Actor.5oS4rixqbIcsziNm]]: Summon an Abyssal Hyena. World actors are also supported.
+*   \[​\[/summon actor=Compendium.draw-steel.monsters.Actor.5oS4rixqbIcsziNm]]: You can specify the actor to summon.
+*   \[​\[/summon Compendium.draw-steel.monsters.Actor.5oS4rixqbIcsziNm count=3]]: You can summon more than one actor at a time by specifying the count.
+*   \[​\[/summon type=companion]]: Perform a companion summon.
+*   \[​\[/summon portfolio=call-forth]]: Perform a portfolio summon using the portfolio for the identified ability.
+*   \[​\[/summon portfolio=call-forth signatureOnly=true]]: Perform a portfolio summon but restrict to signature minions in the portfolio.
+*   \[​\[/summon Actor.5oS4rixqbIcsziNm summoner=Actor.k0hqADu4kFGzDQ9z]]: Specify an actor as the summoner by providing their UUID. Summoner should be a world actor.
