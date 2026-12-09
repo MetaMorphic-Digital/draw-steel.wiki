@@ -12,7 +12,6 @@ Start by checking out the \[\[Frequently Asked Questions]]; more information can
 *   \[\[Actors]]
     *   \[\[Summoning]]
 *   \[\[Items]]
-    *   \[\[Ability Special Effects]]
     *   \[\[Advancements]]
     *   \[\[Power Roll Effects]]
 *   \[\[Active Effects]]
